@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data &amp; AI Mastery 2026 — 320-Hour Professional Training Program</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream:#FAF8F3;--cream2:#F3EFE6;--cream3:#EDE7DA;--white:#FFFFFF;
+    --ink:#1C1917;--ink2:#3D3730;--ink3:#78716C;--ink4:#A8A29E;
+    --border:#DDD6CC;--border2:#C9BFB3;
+    --indigo:#3730A3;--indigo2:#4F46E5;--indigo-l:#EEF2FF;--indigo-m:#C7D2FE;
+    --orange:#EA580C;--orange2:#F97316;--orange-l:#FFF7ED;--orange-m:#FED7AA;
+    --forest:#15803D;--forest2:#16A34A;--forest-l:#F0FDF4;--forest-m:#BBF7D0;
+    --rose:#BE123C;--rose2:#E11D48;--rose-l:#FFF1F2;--rose-m:#FECDD3;
+    --violet:#7C3AED;--violet-l:#F5F3FF;--violet-m:#DDD6FE;
+    --amber:#B45309;--amber-l:#FFFBEB;--amber-m:#FDE68A;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;line-height:1.6}
+  nav{position:sticky;top:0;z-index:100;background:rgba(250,248,243,0.95);backdrop-filter:blur(16px);border-bottom:2px solid var(--ink);padding:0 60px;display:flex;align-items:center;justify-content:space-between;height:68px}
+  .nav-logo{display:flex;align-items:center;gap:12px;font-family:'DM Serif Display',serif;font-size:18px;color:var(--ink);text-decoration:none}
+  .nav-logo-dot{width:10px;height:10px;background:var(--orange);border-radius:50%}
+  .nav-links{display:flex;gap:0}
+  .nav-links a{color:var(--ink3);text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.04em;padding:8px 18px;border-radius:6px;transition:all .2s}
+  .nav-links a:hover{color:var(--ink);background:var(--cream2)}
+  .nav-pill{background:var(--ink);color:var(--cream);font-family:'Fira Code',monospace;font-size:11px;padding:8px 16px;border-radius:999px;letter-spacing:.05em}
+  .hero{position:relative;min-height:100vh;display:grid;grid-template-columns:1fr 1fr;border-bottom:2px solid var(--ink);overflow:hidden}
+  .hero-left{padding:100px 60px 80px;display:flex;flex-direction:column;justify-content:center;border-right:2px solid var(--ink);background:var(--white)}
+  .hero-right{background:var(--indigo);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:60px}
+  .hero-right-pattern{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:40px 40px}
+  .hero-right-circle{position:absolute;border-radius:50%;background:rgba(255,255,255,.06)}
+  .hrc1{width:500px;height:500px;top:-150px;right:-150px}
+  .hrc2{width:300px;height:300px;bottom:-50px;left:-50px}
+  .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:'Fira Code',monospace;font-size:11px;color:var(--orange);letter-spacing:.2em;text-transform:uppercase;margin-bottom:24px;font-weight:500}
+  .hero-eyebrow::before{content:'';width:24px;height:2px;background:var(--orange)}
+  .hero-title{font-family:'DM Serif Display',serif;font-size:clamp(48px,5.5vw,84px);line-height:1.0;letter-spacing:-.02em;color:var(--ink);margin-bottom:24px}
+  .hero-title em{color:var(--indigo);font-style:italic}
+  .hero-subtitle{font-size:16px;color:var(--ink3);max-width:480px;line-height:1.75;margin-bottom:48px;font-weight:400}
+  .hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:var(--ink);border:2px solid var(--ink);margin-bottom:40px}
+  .stat-box{background:var(--white);padding:20px 24px;display:flex;flex-direction:column;gap:4px}
+  .stat-num{font-family:'DM Serif Display',serif;font-size:40px;color:var(--indigo);line-height:1}
+  .stat-label{font-size:11px;color:var(--ink3);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+  .hero-cta-row{display:flex;gap:12px}
+  .btn-primary{background:var(--ink);color:var(--cream);font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;padding:14px 28px;border-radius:8px;text-decoration:none;border:2px solid var(--ink);transition:all .2s}
+  .btn-primary:hover{background:var(--indigo);border-color:var(--indigo)}
+  .btn-secondary{background:transparent;color:var(--ink);font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;padding:14px 28px;border-radius:8px;text-decoration:none;border:2px solid var(--ink);transition:all .2s}
+  .btn-secondary:hover{background:var(--cream2)}
+  .hero-right-content{position:relative;z-index:1}
+  .hero-tag{font-family:'Fira Code',monospace;font-size:10px;color:rgba(255,255,255,.5);letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px}
+  .hero-modules-list{list-style:none}
+  .hero-modules-list li{display:flex;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.85);font-size:15px;font-weight:500}
+  .hero-modules-list li:first-child{border-top:1px solid rgba(255,255,255,.1)}
+  .hml-num{font-family:'DM Serif Display',serif;font-size:28px;color:rgba(255,255,255,.2);min-width:40px;line-height:1}
+  .hml-hrs{margin-left:auto;font-family:'Fira Code',monospace;font-size:11px;color:rgba(255,255,255,.4)}
+  
+  .overview-bar{background:var(--orange);border-bottom:2px solid var(--ink);overflow:hidden}
+  .overview-bar-inner{display:grid;grid-template-columns:repeat(6,1fr)}
+  .ob-item{padding:24px 28px;border-right:1px solid rgba(0,0,0,.15);display:flex;flex-direction:column;gap:6px}
+  .ob-item:last-child{border-right:none}
+  .ob-icon{font-size:20px}
+  .ob-label{font-family:'Fira Code',monospace;font-size:9px;color:rgba(0,0,0,.5);letter-spacing:.18em;text-transform:uppercase}
+  .ob-value{font-size:14px;font-weight:800;color:var(--white)}
+  
+  .container{max-width:1240px;margin:0 auto;padding:0 60px}
+  .section-label{font-family:'Fira Code',monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink4);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+  .section-label::after{content:'';flex:1;height:1px;background:var(--border);max-width:60px}
+  .section-title{font-family:'DM Serif Display',serif;font-size:clamp(32px,4vw,52px);line-height:1.1;letter-spacing:-.01em;color:var(--ink)}
+  .section-title em{color:var(--indigo);font-style:italic}
+  
+  /* NEW ARCHITECTURE DIAGRAM SECTION */
+  .architecture-section{padding:100px 0;background:var(--white);border-bottom:2px solid var(--ink)}
+  .architecture-header { margin-bottom: 40px; text-align: center; display: flex; flex-direction: column; align-items: center; }
+  .architecture-header .section-label::after { display: none; }
+  .architecture-header p { font-size:16px; color:var(--ink3); max-width:600px; margin-top: 16px; line-height: 1.7; }
+  .arch-flow { display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 40px; }
+  .arch-node { width: 240px; border: 2px solid var(--ink); border-radius: 12px; background: var(--cream); overflow: hidden; box-shadow: 4px 4px 0 var(--ink); display: flex; flex-direction: column; }
+  .arch-node-header { padding: 16px; color: var(--white); font-family: 'DM Serif Display', serif; font-size: 20px; text-align: center; border-bottom: 2px solid var(--ink); line-height: 1.1; }
+  .arch-node-body { padding: 20px; background: var(--white); flex-grow: 1; }
+  .arch-node-body ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+  .arch-node-body li { font-size: 13px; font-weight: 600; color: var(--ink2); padding-left: 18px; position: relative; line-height: 1.4; }
+  .arch-node-body li::before { content: '■'; font-size: 8px; color: var(--orange); position: absolute; left: 0; top: 4px; }
+  .arch-arrow { font-size: 24px; color: var(--ink4); font-weight: bold; }
+
+  .progress-section{padding:100px 0;background:var(--cream2);border-bottom:2px solid var(--ink)}
+  .progress-layout{display:grid;grid-template-columns:380px 1fr;gap:80px;align-items:start}
+  .progress-intro p{font-size:15px;color:var(--ink3);line-height:1.8;margin-top:16px}
+  .progress-bars{display:flex;flex-direction:column;gap:0}
+  .progress-item{display:grid;grid-template-columns:220px 1fr 70px;align-items:center;gap:20px;padding:18px 0;border-bottom:1px solid var(--border)}
+  .progress-item:first-child{border-top:1px solid var(--border)}
+  .progress-label{font-size:14px;font-weight:600;color:var(--ink2)}
+  .progress-track{height:8px;background:var(--cream3);border-radius:99px;overflow:hidden;border:1px solid var(--border2)}
+  .progress-fill{height:100%;border-radius:99px;transition:width 1.2s cubic-bezier(.34,1.56,.64,1)}
+  .fill-1{background:linear-gradient(90deg,var(--indigo),var(--indigo2))}
+  .fill-2{background:linear-gradient(90deg,var(--orange),var(--orange2))}
+  .fill-3{background:linear-gradient(90deg,var(--violet),#9333ea)}
+  .fill-4{background:linear-gradient(90deg,var(--rose),var(--rose2))}
+  .fill-5{background:linear-gradient(90deg,var(--forest),var(--forest2))}
+  .fill-6{background:linear-gradient(90deg,var(--amber),#d97706)}
+  .progress-hrs{font-family:'Fira Code',monospace;font-size:12px;color:var(--ink3);text-align:right;font-weight:500}
+  
+  .modules-section{padding:100px 0;background:var(--cream)}
+  .modules-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:60px;gap:40px}
+  .modules-header p{font-size:15px;color:var(--ink3);max-width:380px;line-height:1.7}
+  .module-card{border:2px solid var(--ink);border-radius:16px;margin-bottom:20px;overflow:hidden;background:var(--white);box-shadow:4px 4px 0 var(--ink);transition:box-shadow .2s,transform .2s}
+  .module-card:hover,.module-card.open{box-shadow:6px 6px 0 var(--ink);transform:translate(-1px,-1px)}
+  .module-header-bar{padding:0;display:grid;grid-template-columns:80px 1fr auto auto;align-items:stretch;cursor:pointer;user-select:none}
+  .module-num-col{display:flex;align-items:center;justify-content:center;border-right:2px solid var(--ink);padding:28px 0}
+  .module-num-big{font-family:'DM Serif Display',serif;font-size:36px;color:var(--ink4);line-height:1}
+  .module-info-col{padding:24px 28px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+  .module-name{font-family:'DM Serif Display',serif;font-size:22px;color:var(--ink);line-height:1.2}
+  .module-tags{display:flex;gap:8px;flex-wrap:wrap}
+  .mtag{font-family:'Fira Code',monospace;font-size:10px;padding:4px 10px;border-radius:4px;font-weight:500;letter-spacing:.06em}
+  .mt-indigo{background:var(--indigo-l);color:var(--indigo);border:1px solid var(--indigo-m)}
+  .mt-orange{background:var(--orange-l);color:var(--orange);border:1px solid var(--orange-m)}
+  .mt-violet{background:var(--violet-l);color:var(--violet);border:1px solid var(--violet-m)}
+  .mt-rose{background:var(--rose-l);color:var(--rose);border:1px solid var(--rose-m)}
+  .mt-forest{background:var(--forest-l);color:var(--forest);border:1px solid var(--forest-m)}
+  .mt-amber{background:var(--amber-l);color:var(--amber);border:1px solid var(--amber-m)}
+  .gap-filler-pill{background:var(--rose-l);color:var(--rose);font-family:'Fira Code',monospace;font-size:10px;padding:2px 8px;border-radius:99px;border:1px solid var(--rose-m);margin-left:10px;vertical-align:middle;font-weight:bold;}
+  .module-hours-col{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 32px;border-left:2px solid var(--ink);background:var(--cream);min-width:100px;gap:2px}
+  .mh-num{font-family:'DM Serif Display',serif;font-size:36px;color:var(--indigo);line-height:1}
+  .mh-label{font-size:10px;font-weight:700;color:var(--ink4);letter-spacing:.1em;text-transform:uppercase}
+  .module-toggle-col{display:flex;align-items:center;justify-content:center;padding:24px 20px;border-left:2px solid var(--ink);background:var(--cream2);min-width:60px}
+  .toggle-icon{width:32px;height:32px;border:2px solid var(--ink);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--ink);font-weight:300;transition:all .25s;background:var(--white)}
+  .module-card.open .toggle-icon{background:var(--indigo);color:var(--white);border-color:var(--indigo);transform:rotate(45deg)}
+  .module-body{display:none;border-top:2px solid var(--ink)}
+  .module-card.open .module-body{display:block}
+  .tab-bar{display:flex;border-bottom:2px solid var(--ink);background:var(--cream2)}
+  .tab-btn{font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:16px 28px;border:none;background:transparent;color:var(--ink3);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;transition:all .2s;display:flex;align-items:center;gap:8px}
+  .tab-btn:hover{color:var(--ink)}
+  .tab-btn.active{color:var(--indigo);border-bottom-color:var(--indigo);background:var(--white)}
+  .tab-btn .tab-icon{font-size:15px}
+  .tab-content{display:none;padding:40px;background:var(--white)}
+  .tab-content.active{display:block}
+  
+  /* Theory Styles */
+  .theory-intro{background:var(--indigo-l);border:1px solid var(--indigo-m);border-left:4px solid var(--indigo);border-radius:10px;padding:20px 24px;margin-bottom:36px}
+  .theory-intro-label{font-family:'Fira Code',monospace;font-size:9px;color:var(--indigo);letter-spacing:.2em;text-transform:uppercase;font-weight:600;margin-bottom:8px}
+  .theory-intro p{font-size:14px;color:var(--ink2);line-height:1.8}
+  .chapter{margin-bottom:16px;border:1.5px solid var(--border);border-radius:10px;overflow:hidden;background:var(--white)}
+  .chapter-header{background:var(--cream);padding:18px 24px;display:flex;align-items:center;gap:16px;cursor:pointer;border-bottom:1.5px solid transparent;transition:background .2s}
+  .chapter.ch-open .chapter-header{border-bottom-color:var(--border);background:var(--cream2)}
+  .chapter-num{font-family:'Fira Code',monospace;font-size:10px;color:var(--ink4);letter-spacing:.1em;min-width:56px;font-weight:500}
+  .chapter-title{font-size:15px;font-weight:700;color:var(--ink);flex:1}
+  .chapter-duration{font-family:'Fira Code',monospace;font-size:10px;color:var(--orange);background:var(--orange-l);border:1px solid var(--orange-m);padding:4px 10px;border-radius:4px;font-weight:500}
+  .chapter-arrow{width:24px;height:24px;border:1.5px solid var(--border2);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--ink3);transition:all .25s;}
+  .chapter.ch-open .chapter-arrow{background:var(--indigo);color:var(--white);border-color:var(--indigo);transform:rotate(90deg)}
+  .chapter-body{display:none;padding:28px}
+  .chapter.ch-open .chapter-body{display:block}
+  .theory-section-title{font-family:'Fira Code',monospace;font-size:10px;color:var(--indigo);letter-spacing:.2em;text-transform:uppercase;font-weight:600;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--indigo-m)}
+  .theory-section p{font-size:14px;color:var(--ink2);line-height:1.85;margin-bottom:12px}
+  .concept-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+  .concept-card{background:var(--cream);border:1.5px solid var(--border);border-radius:10px;padding:16px 18px}
+  .concept-card-title{font-size:13px;font-weight:700;color:var(--indigo);margin-bottom:8px}
+  .concept-card p{font-size:13px;color:var(--ink3);line-height:1.65;margin:0}
+  .key-points{list-style:none;display:flex;flex-direction:column;gap:10px;margin:14px 0}
+  .key-points li{font-size:14px;color:var(--ink2);padding-left:20px;position:relative;line-height:1.65}
+  .key-points li::before{content:'';position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--orange);border-radius:50%}
+  .info-box{background:var(--indigo-l);border:1px solid var(--indigo-m);border-radius:10px;padding:14px 18px;margin:14px 0;display:flex;gap:12px;align-items:flex-start}
+  .info-box .i-icon{font-size:16px;flex-shrink:0;margin-top:1px}
+  .info-box p{font-size:13px;color:var(--indigo);line-height:1.65;margin:0}
+
+  /* LAB STYLES - Updated without raw code */
+  .lab-section-title{font-family:'DM Serif Display',serif;font-size:22px;color:var(--ink);margin-bottom:8px; border-bottom: 2px solid var(--cream3); padding-bottom: 12px; margin-top: 32px;}
+  .lab-section-title:first-child{margin-top: 0;}
+  .lab-meta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px; margin-top: 12px;}
+  .lab-badge{font-family:'Fira Code',monospace;font-size:9px;background:var(--indigo);color:var(--white);padding:4px 10px;border-radius:4px;letter-spacing:.1em;font-weight:600}
+  .lab-objective{background:var(--forest-l);border:1px solid var(--forest-m);border-left:4px solid var(--forest);border-radius:0 10px 10px 0;padding:16px 20px;margin-bottom:20px}
+  .lab-objective-title{font-family:'Fira Code',monospace;font-size:9px;color:var(--forest);letter-spacing:.2em;text-transform:uppercase;font-weight:600;margin-bottom:8px}
+  .lab-objective ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+  .lab-objective ul li{font-size:13px;color:#14532d;padding-left:16px;position:relative}
+  .lab-objective ul li::before{content:'✓';position:absolute;left:0;color:var(--forest);font-weight:700}
+  .scenario-box {background:var(--cream);border:1.5px solid var(--border);border-radius:12px;padding:24px;margin-bottom:24px; box-shadow: 2px 2px 0 var(--border2);}
+  .scenario-box p {font-size: 14px; color: var(--ink2); line-height: 1.7; margin-bottom: 12px;}
+  .scenario-box p:last-child {margin-bottom: 0;}
+  .scenario-box strong {color: var(--ink); font-weight: 700;}
+  .scenario-tag { display: inline-block; font-family:'Fira Code',monospace;font-size:10px;background:var(--white);border:1px solid var(--border2);padding:2px 8px;border-radius:4px;margin-right:8px; margin-bottom:8px;}
+
+  /* project card (Mod 6) */
+  .project-card{border:2px solid var(--ink);border-radius:14px;overflow:hidden;margin-bottom:32px;box-shadow:4px 4px 0 var(--ink)}
+  .project-header{background:var(--ink);color:var(--cream);padding:20px 28px;display:flex;align-items:center;gap:16px}
+  .project-icon{font-size:28px}
+  .project-label{font-family:'Fira Code',monospace;font-size:9px;color:rgba(255,255,255,.4);letter-spacing:.2em;text-transform:uppercase;margin-bottom:4px}
+  .project-name{font-family:'DM Serif Display',serif;font-size:22px;color:var(--cream)}
+  .project-body{padding:28px;background:var(--white)}
+  .project-stack{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+  .stack-chip{font-family:'Fira Code',monospace;font-size:10px;background:var(--cream2);color:var(--ink3);border:1px solid var(--border);padding:4px 10px;border-radius:4px}
+  .lab-desc{font-size:14px;color:var(--ink2);line-height:1.7;}
+  
+  /* schedule */
+  .schedule-section{padding:100px 0;background:var(--cream2);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+  .schedule-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:48px;gap:40px}
+  .schedule-header p{font-size:15px;color:var(--ink3);max-width:340px;line-height:1.7}
+  .schedule-table{width:100%;border-collapse:collapse;font-size:13px;background:var(--white);border:2px solid var(--ink);border-radius:12px;overflow:hidden;box-shadow:4px 4px 0 var(--ink)}
+  .schedule-table th{background:var(--ink);color:var(--cream);font-family:'Fira Code',monospace;font-size:10px;letter-spacing:.15em;text-transform:uppercase;padding:16px 20px;text-align:left}
+  .schedule-table td{padding:15px 20px;border-bottom:1px solid var(--border);color:var(--ink3);vertical-align:middle}
+  .schedule-table tr:last-child td{border-bottom:none}
+  .schedule-table tr:hover td{background:var(--cream)}
+  .week-num{font-family:'Fira Code',monospace;font-size:11px;color:var(--ink4)}
+  .week-title{font-size:13px;font-weight:600;color:var(--ink)}
+  .phase-pill{display:inline-block;font-family:'Fira Code',monospace;font-size:9px;padding:4px 10px;border-radius:999px;letter-spacing:.08em;font-weight:600;border:1px solid}
+  
+  /* tools */
+  .tools-section{padding:100px 0;background:var(--white);border-top:2px solid var(--ink)}
+  .tools-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:48px;gap:40px}
+  .tools-header p{font-size:15px;color:var(--ink3);max-width:340px;line-height:1.7}
+  .tools-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .tool-card{background:var(--cream);border:1.5px solid var(--border);border-radius:12px;padding:22px 20px;transition:all .2s}
+  .tool-card:hover{border-color:var(--indigo-m);background:var(--indigo-l);transform:translateY(-2px);box-shadow:0 4px 16px rgba(55,48,163,.1)}
+  .tool-icon{font-size:26px;margin-bottom:12px}
+  .tool-name{font-size:14px;font-weight:800;color:var(--ink);margin-bottom:6px}
+  .tool-desc{font-size:12px;color:var(--ink3);line-height:1.55}
+  
+  footer{background:var(--ink);color:var(--cream);padding:60px;display:flex;align-items:center;justify-content:space-between;gap:40px}
+  .footer-logo{font-family:'DM Serif Display',serif;font-size:24px;color:var(--cream)}
+  .footer-logo span{color:var(--orange2);font-style:italic}
+  footer p{font-size:12px;color:rgba(255,255,255,.4);font-family:'Fira Code',monospace;line-height:1.7}
+  
+  @media(max-width:1024px){
+    .hero{grid-template-columns:1fr;min-height:auto}.hero-right{display:none}.hero-left{border-right:none}
+    nav{padding:0 24px}.nav-links{display:none}.container{padding:0 24px}
+    .overview-bar-inner{grid-template-columns:repeat(3,1fr)}
+    .progress-layout{grid-template-columns:1fr;gap:40px}
+    .tools-grid{grid-template-columns:repeat(2,1fr)}
+    .concept-grid{grid-template-columns:1fr}
+    .hero-left{padding:60px 24px}
+    .arch-flow {flex-direction: column;}
+    .arch-arrow { transform: rotate(90deg); margin: -10px 0;}
+    footer{flex-direction:column;padding:40px 24px}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="#"><div class="nav-logo-dot"></div>Data &amp; AI Mastery</a>
+  <div class="nav-links">
+    <a href="#architecture">Architecture</a><a href="#modules">Curriculum</a>
+    <a href="#schedule">Schedule</a><a href="#tools">Tech Stack</a>
+  </div>
+  <div class="nav-pill">320 hrs · Professional</div>
+</nav>
+
+<div class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Professional Training Program 2026</div>
+    <h1 class="hero-title">Data &amp; <em>AI</em><br>Mastery<br>Program</h1>
+    <p class="hero-subtitle">The fully updated 320-hour curriculum bridging the gap between theory and enterprise deployment. Now enriched with ML-flavored DSA, SQL fundamentals, Agentic Platforms, and MLOps Governance.</p>
+    <div class="hero-stats">
+      <div class="stat-box"><span class="stat-num">320</span><span class="stat-label">Total Hours</span></div>
+      <div class="stat-box"><span class="stat-num">6</span><span class="stat-label">Core Modules</span></div>
+      <div class="stat-box"><span class="stat-num">18</span><span class="stat-label">Full Lab Sessions</span></div>
+      <div class="stat-box"><span class="stat-num">12</span><span class="stat-label">Weeks</span></div>
+    </div>
+    <div class="hero-cta-row">
+      <a href="#modules" class="btn-primary">Explore Curriculum</a>
+      <a href="#architecture" class="btn-secondary">View Architecture Flow</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-right-pattern"></div>
+    <div class="hero-right-circle hrc1"></div>
+    <div class="hero-right-circle hrc2"></div>
+    <div class="hero-right-content">
+      <div class="hero-tag">// Course Modules (Updated for 2026)</div>
+      <ul class="hero-modules-list">
+        <li><span class="hml-num">01</span>Core Python &amp; DSA for AI<span class="hml-hrs">50 hrs</span></li>
+        <li><span class="hml-num">02</span>Dev Tools &amp; SQL Persistence<span class="hml-hrs">35 hrs</span></li>
+        <li><span class="hml-num">03</span>Data Science &amp; Classic ML<span class="hml-hrs">55 hrs</span></li>
+        <li><span class="hml-num">04</span>Agentic RAG &amp; Graph Models<span class="hml-hrs">68 hrs</span></li>
+        <li><span class="hml-num">05</span>AWS Platform &amp; Observability<span class="hml-hrs">72 hrs</span></li>
+        <li><span class="hml-num">06</span>Capstone &amp; Interview Prep<span class="hml-hrs">40 hrs</span></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div id="overview" class="overview-bar">
+  <div class="overview-bar-inner">
+    <div class="ob-item"><div class="ob-icon">🐍</div><div class="ob-label">Foundation</div><div class="ob-value">Python &amp; DSA</div></div>
+    <div class="ob-item"><div class="ob-icon">🗄️</div><div class="ob-label">Persistence</div><div class="ob-value">SQL &amp; Vector DBs</div></div>
+    <div class="ob-item"><div class="ob-icon">📊</div><div class="ob-label">Data &amp; ML</div><div class="ob-value">Pandas · PyTorch</div></div>
+    <div class="ob-item"><div class="ob-icon">🤖</div><div class="ob-label">Agent Dev</div><div class="ob-value">LangGraph · RAG</div></div>
+    <div class="ob-item"><div class="ob-icon">☁️</div><div class="ob-label">Enterprise</div><div class="ob-value">AWS &amp; Governance</div></div>
+    <div class="ob-item"><div class="ob-icon">👁️</div><div class="ob-label">MLOps</div><div class="ob-value">Observability</div></div>
+  </div>
+</div>
+
+<!-- NEW ARCHITECTURE DIAGRAM SECTION -->
+<section id="architecture" class="architecture-section">
+  <div class="container">
+    <div class="architecture-header">
+      <div class="section-label">Market-Aligned Architecture</div>
+      <h2 class="section-title">The 2026 AI <em>Value Chain</em></h2>
+      <p>This program covers the complete end-to-end architecture required to build, scale, and govern modern Agentic AI systems in a production enterprise environment. Our modules map directly to this deployment pipeline.</p>
+    </div>
+
+    <div class="arch-flow">
+      <!-- Node 1 -->
+      <div class="arch-node">
+        <div class="arch-node-header" style="background:var(--indigo)">1. Data Foundation</div>
+        <div class="arch-node-body">
+          <ul>
+            <li>Python OOP & Algorithmic Logic (DSA)</li>
+            <li>PostgreSQL & Relational Data</li>
+            <li>ChromaDB Vector Stores</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="arch-arrow">→</div>
+      
+      <!-- Node 2 -->
+      <div class="arch-node">
+        <div class="arch-node-header" style="background:var(--violet)">2. Model Engineering</div>
+        <div class="arch-node-body">
+          <ul>
+            <li>Classic ML & XGBoost Pipelines</li>
+            <li>PyTorch & Deep Learning</li>
+            <li>HuggingFace LoRA Fine-Tuning</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="arch-arrow">→</div>
+      
+      <!-- Node 3 -->
+      <div class="arch-node">
+        <div class="arch-node-header" style="background:var(--rose)">3. Agentic AI</div>
+        <div class="arch-node-body">
+          <ul>
+            <li>ReAct Logic & Tool Calling</li>
+            <li>Multi-Agent StateGraphs</li>
+            <li>Advanced RAG & Graph Pathing</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="arch-arrow">→</div>
+      
+      <!-- Node 4 -->
+      <div class="arch-node">
+        <div class="arch-node-header" style="background:var(--forest)">4. Enterprise MLOps</div>
+        <div class="arch-node-body">
+          <ul>
+            <li>Docker & CI/CD Pipelines</li>
+            <li>AWS Bedrock Integration</li>
+            <li>AI Safety, Guardrails & Observability</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="progress-section">
+  <div class="container">
+    <div class="progress-layout">
+      <div class="progress-intro">
+        <div class="section-label">Hour Distribution</div>
+        <h2 class="section-title">Course <em>Architecture</em></h2>
+        <p>Progressive skill building — comprehensively updated to meet top-tier AI Engineering hiring loops with targeted Data Structures, algorithmic logic, SQL data engineering, and production monitoring.</p>
+      </div>
+      <div class="progress-bars" id="progress-bars">
+        <div class="progress-item"><div class="progress-label">Mod 1 — Python &amp; DSA</div><div class="progress-track"><div class="progress-fill fill-1" style="width:15.6%"></div></div><div class="progress-hrs">50 hrs</div></div>
+        <div class="progress-item"><div class="progress-label">Mod 2 — SQL &amp; DevTools</div><div class="progress-track"><div class="progress-fill fill-2" style="width:10.9%"></div></div><div class="progress-hrs">35 hrs</div></div>
+        <div class="progress-item"><div class="progress-label">Mod 3 — Data &amp; AI Libs</div><div class="progress-track"><div class="progress-fill fill-3" style="width:17.2%"></div></div><div class="progress-hrs">55 hrs</div></div>
+        <div class="progress-item"><div class="progress-label">Mod 4 — Agentic RAG</div><div class="progress-track"><div class="progress-fill fill-4" style="width:21.3%"></div></div><div class="progress-hrs">68 hrs</div></div>
+        <div class="progress-item"><div class="progress-label">Mod 5 — AWS &amp; MLOps</div><div class="progress-track"><div class="progress-fill fill-5" style="width:22.5%"></div></div><div class="progress-hrs">72 hrs</div></div>
+        <div class="progress-item"><div class="progress-label">Mod 6 — Capstone</div><div class="progress-track"><div class="progress-fill fill-6" style="width:12.5%"></div></div><div class="progress-hrs">40 hrs</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="modules" class="modules-section">
+  <div class="container">
+    <div class="modules-header">
+      <div><div class="section-label">Full Curriculum</div><h2 class="section-title">Course <em>Modules</em></h2></div>
+      <p>Every module is meticulously detailed with rich theoretical concepts mapping directly to applied, scenario-driven laboratory work.</p>
+    </div>
+
+    <!-- MODULE 1: Python & DSA -->
+    <div class="module-card" id="mod1">
+      <div class="module-header-bar" onclick="toggleModule('mod1')">
+        <div class="module-num-col"><div class="module-num-big">01</div></div>
+        <div class="module-info-col">
+          <div class="module-name">Core Python &amp; DSA for AI <span class="gap-filler-pill">NEW: DSA GATEWAY</span></div>
+          <div class="module-tags">
+            <span class="mtag mt-indigo">Arrays/HashMaps</span>
+            <span class="mtag mt-indigo">Trees/BFS/DFS</span>
+            <span class="mtag mt-orange">DP & Heaps</span>
+          </div>
+        </div>
+        <div class="module-hours-col"><span class="mh-num">50</span><span class="mh-label">Hours</span></div>
+        <div class="module-toggle-col"><div class="toggle-icon">+</div></div>
+      </div>
+      <div class="module-body">
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="switchTab('mod1','theory')"><span class="tab-icon">📖</span>Theory Reference</button>
+          <button class="tab-btn" onclick="switchTab('mod1','labs')"><span class="tab-icon">🔬</span>Lab Sessions</button>
+        </div>
+        
+        <div class="tab-content active" id="mod1-theory">
+          <div class="theory-intro">
+            <div class="theory-intro-label">// Module Theory — ML-Flavored DSA Integration</div>
+            <p>Master the algorithmic foundation required for FAANG-level AI interviews. Focus strictly on data structures used in modern ML pipelines: Arrays/HashMaps for feature vectors, Graphs (BFS/DFS) for Agentic reasoning paths, and Complexity Analysis for scaling high-frequency inference.</p>
+          </div>
+
+          <div class="chapter" id="m1-ch1">
+            <div class="chapter-header" onclick="toggleChapter('m1-ch1')">
+              <div class="chapter-num">CH 01</div>
+              <div class="chapter-title">Big-O &amp; Algorithmic Complexity</div>
+              <div class="chapter-duration">5 HRS</div>
+              <div class="chapter-arrow">▶</div>
+            </div>
+            <div class="chapter-body">
+              <div class="theory-section">
+                <div class="theory-section-title">Time & Space Complexity in AI</div>
+                <p>Understanding Big-O is not just for software engineering; it dictates whether an ML pipeline can process 1 million rows in seconds or days. We focus on evaluating nested loops during data processing and memory utilization during batch matrix operations.</p>
+                <div class="concept-grid">
+                  <div class="concept-card">
+                    <div class="concept-card-title">O(1) & O(log N)</div>
+                    <p>Constant and Logarithmic time. Crucial for understanding why HashMaps (O(1) lookups) dominate embedding caches, and Binary Search (O(log N)) applies to sorted hyperparameter grid searches.</p>
+                  </div>
+                  <div class="concept-card">
+                    <div class="concept-card-title">O(N) & O(N log N)</div>
+                    <p>Linear time scaling. Processing a dataset row by row is O(N). Efficient sorting algorithms used in data manipulation (like Timsort in Python) run in O(N log N).</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chapter" id="m1-ch2">
+            <div class="chapter-header" onclick="toggleChapter('m1-ch2')">
+              <div class="chapter-num">CH 02</div>
+              <div class="chapter-title">Arrays, HashMaps &amp; Strings</div>
+              <div class="chapter-duration">10 HRS</div>
+              <div class="chapter-arrow">▶</div>
+            </div>
+            <div class="chapter-body">
+              <div class="theory-section">
+                <div class="theory-section-title">The Backbone of Data Processing</div>
+                <p>Vectors and matrices are fundamentally arrays. Dictionaries (HashMaps) are the underlying mechanism for mapping categorical variables to encodings and handling JSON payloads.</p>
+                <ul class="key-points">
+                  <li><strong>Two-Pointer Techniques:</strong> Efficient sequence traversal, used heavily in tokenizing and string manipulation for NLP.</li>
+                  <li><strong>Sliding Windows:</strong> Crucial for time-series data framing and context window generation in LLMs.</li>
+                  <li><strong>Hash Collisions:</strong> Understanding memory overhead when building massive vocabulary lookup tables.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="chapter" id="m1-ch3">
+            <div class="chapter-header" onclick="toggleChapter('m1-ch3')">
+              <div class="chapter-num">CH 03</div>
+              <div class="chapter-title">Trees, Graphs (BFS/DFS) &amp; Heaps</div>
+              <div class="chapter-duration">15 HRS</div>
+              <div class="chapter-arrow">▶</div>
+            </div>
+            <div class="chapter-body">
+              <div class="theory-section">
+                <div class="theory-section-title">Agent Pathing & Real-time Queues</div>
+                <p>Modern AI relies heavily on Graph Theory. A Knowledge Graph is a graph. A LangGraph state machine is a graph. Understanding Graph Traversal enables you to construct optimal pathing for autonomous agents.</p>
+                <div class="info-box">
+                  <div class="i-icon">ℹ️</div>
+                  <p><strong>Heaps for Inference:</strong> Priority Queues (implemented via Min-Heaps) are standard in production to handle high-priority prompt inferences over background batch jobs, ensuring O(log N) insertion/extraction.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="tab-content" id="mod1-labs">
+          <!-- Lab 1 -->
+          <div class="lab-section-title">Lab 1 — CLI Data Pipeline Tool</div>
+          <div class="lab-meta"><span class="lab-badge">LAB 1</span><span class="lab-badge" style="background:var(--forest)">2 HRS</span></div>
+          <div class="lab-objective">
+            <div class="lab-objective-title">🎯 Learning Objectives</div>
+            <ul>
+              <li>Use dataclasses, CSV/JSON I/O, argparse</li>
+              <li>Implement Python OOP concepts robustly</li>
+              <li>Analyze Time/Space complexity (Big-O) when extracting large files</li>
+            </ul>
+          </div>
+          <div class="scenario-box">
+            <span class="scenario-tag">Python Scripting</span> <span class="scenario-tag">Data Engineering</span>
+            <p><strong>Scenario:</strong> Students architect a command-line pipeline to extract, validate, transform, and load large CSV datasets. The focus is on writing clean, object-oriented Python while optimizing Big-O time and space complexities during data parsing.</p>
+            <p><strong>Deliverable:</strong> A fully production-ready Python CLI utility with comprehensive error handling, logging, and type hints.</p>
+          </div>
+
+          <!-- Lab 2 -->
+          <div class="lab-section-title">Lab 2A — OOP Inventory Management Architecture</div>
+          <div class="lab-meta"><span class="lab-badge">LAB 2A</span><span class="lab-badge" style="background:var(--forest)">2.5 HRS</span></div>
+          <div class="lab-objective">
+            <div class="lab-objective-title">🎯 Learning Objectives</div>
+            <ul>
+              <li>Implement multiple inheritance and Abstract Base Classes (ABCs)</li>
+              <li>Utilize operator overloading and dunder methods in classes</li>
+            </ul>
+          </div>
+          <div class="scenario-box">
+            <span class="scenario-tag">Advanced OOP</span> <span class="scenario-tag">Software Architecture</span>
+            <p><strong>Scenario:</strong> Establish a robust backend domain model mimicking enterprise inventory systems. This lab enforces strict typing and advanced Python class architecture concepts heavily utilized when defining custom PyTorch Datasets or LangChain tools.</p>
+            <p><strong>Deliverable:</strong> An extensible set of Python classes utilizing abstract methods, dunder methods, and inheritance hierarchies.</p>
+          </div>
+
+          <!-- NEW LAB for DSA -->
+          <div class="lab-section-title">Lab 2B — ML-Flavored DSA: Agent Pathfinding & Priority Queues</div>
+          <div class="lab-meta"><span class="lab-badge">LAB 2B</span><span class="lab-badge" style="background:var(--forest)">3 HRS</span></div>
+          <div class="lab-objective">
+            <div class="lab-objective-title">🎯 Learning Objectives</div>
+            <ul>
+              <li>Implement Graph Traversal (BFS) to map decision trees in an Agent.</li>
+              <li>Utilize Python's `heapq` for constructing real-time Priority Inference Queues.</li>
+            </ul>
+          </div>
+          <div class="scenario-box">
+            <span class="scenario-tag">Algorithms</span> <span class="scenario-tag">Data Structures</span>
+            <p><strong>Scenario:</strong> Pure competitive programming is translated into AI Engineering use-cases. Students implement Breadth-First Search (BFS) to find the shortest reasoning path through an agent's knowledge graph. They then build an O(log N) Priority Queue using Min-Heaps to handle varied-priority LLM prompt inferences.</p>
+            <p><strong>Deliverable:</strong> A tested Python module demonstrating efficient graph traversals and heap-based queue management for ML APIs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- MODULE 2: SQL & DevTools -->
+    <div class="module-card" id="mod2">
+      <div class="module-header-bar" onclick="toggleModule('mod2')">
+        <div class="module-num-col"><div class="module-num-big">02</div></div>
+        <div class="module-info-col">
+          <div class="module-name">Software Dev Tools &amp; SQL Persistence <span class="gap-filler-pill">NEW: SQL BASELINE</span></div>
+          <div class="module-tags">
+            <span class="mtag mt-orange">PostgreSQL</span>
+            <span class="mtag mt-orange">Docker</span>
+            <span class="mtag mt-forest">CI/CD Pipeline</span>
+          </div>
+        </div>
+        <div class="module-hours-col"><span class="mh-num">35</span><span class="mh-label">Hours</span></div>
+        <div class="module-toggle-col"><div class="toggle-icon">+</div></div>
+      </div>
+      <div class="module-body">
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="switchTab('mod2','theory')"><span class="tab-icon">📖</span>Theory Reference</button>
+          <button class="tab-btn" onclick="switchTab('mod2','labs')"><span class="tab-icon">🔬</span>Lab Sessions</button>
+        </div>
+        
+        <div class="tab-content active" id="mod2-theory">
+          <div class="theory-intro">
+            <div class="theory-intro-label">// Module Theory — SQL & Dev Practices</div>
+            <p>Bridging the data gap: Advanced SQL querying (PostgreSQL) is taught as a required baseline for 90%+ of AI job specs. Learn to build production-grade containers for ML services, set up CI/CD, and query structured data efficiently.</p>
+          </div>
+
+          <div class="chapter" id="m2-ch1">
+            <div class="chapter-header" onclick="toggleChapter('m2-ch1')">
+              <div class="chapter-num">CH 01</div>
+              <div class="chapter-title">Relational Data & Advanced SQL</div>
+              <div class="chapter-duration">10 HRS</div>
+              <div class="chapter-arrow">▶</div>
+            </div>
+            <div class="chapter-body">
+              <div class="theory-section">
+                <div class="theory-section-title">The Foundation of Data Eng</div>
+                <p>Before moving data into vectors or arrays, you must extract it from warehouses. We cover Window Functions, CTEs (Common Table Expressions), and complex Joins used for preparing datasets for machine learning models.</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="chapter" id="m2-ch2">
+            <div class="chapter-header" onclick="toggleChapter('m2-ch2')">
+              <div class="chapter-num">CH 02</div>
+              <div class="chapter-title">Containerization & Docker</div>
+              <div class="chapter-duration">10 HRS</div>
+              <div class="chapter-arrow">▶</div>
+            </div>
+            <div class="chapter-body">
+              <div class="theory-section">
+                <div class="theory-section-title">Isolating ML Environments</div>
+                <p>Python environment reproducibility is notoriously difficult. Docker solves this. Learn multi-stage builds to dramatically reduce image sizes for heavy frameworks like PyTorch and Scikit-Learn.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="tab-content" id="mod2-labs">
+          <div class="lab-section-title">Lab 3 — Dockerize FastAPI with PostgreSQL & Redis</div>
+          <div class="lab-meta"><span class="lab-badge">LAB 3</span><span class="lab-badge" style="background:var(--forest)">3 HRS</span></div>
+          <div class="lab-objective">
+            <div class="lab-objective-title">🎯 Learning Objectives</div>
+            <ul>
+              <li>Integrate PostgreSQL for relational data persistence.</li>
+              <li>Build a FastAPI REST API with ML prediction endpoints.</li>
+              <li>Run multi-container setups using Docker Compose.</li>
+            </ul>
+          </div>
+          <div class="scenario-box">
+            <span class="scenario-tag">Docker</span> <span class="scenario-tag">PostgreSQL</span> <span class="scenario-tag">FastAPI</span>
+            <p><strong>Scenario:</strong> An ML model requires user history to make a prediction. Students construct a multi-container Docker architecture connecting a FastAPI service to a PostgreSQL database and a Redis cache.</p>
+            <p><strong>Deliverable:</strong> A `docker-compose.yml` ecosystem where the API executes SQL queries to fetch relational data, processes the ML inference, and caches the result.</p>
+          </div>
+
+          <div class="lab-section-title">Lab 4 — CI/CD Pipeline via GitHub Actions</div>
+          <div class="lab-meta"><span class="lab-badge">LAB 4</span><span class="lab-badge" style="background:var(--forest)">2.5 HRS</span></div>
+          <div class="lab-objective">
+            <div class="lab-objective-title">🎯 Learning Objectives</div>
+            <ul>
+              <li>Automate PyTest execution on repository push.</li>
+              <li>Implement Ruff formatting checks automatically.</li>
+              <li>Build and push Docker containers to registries.</li>
+            </ul>
+          </div>
+          <div class="scenario-box">
+            <span class="scenario-tag">CI/CD</span> <span class="scenario-tag">GitHub Actions</span>
+            <p><strong>Scenario:</strong> Transitioning from "it works on my machine" to production standards. Students configure a GitHub Actions workflow to automate their testing and linting pipelines before any code reaches the deployment stage.</p>
+            <p><strong>Deliverable:</strong> A passing automated pipeline executing PyTest suites and Ruff style checks in the cloud.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- MODULE 3: Data & ML -->
+    <div class="module-card" id="mod3">
+      <div class="module-header-bar" onclick="toggleModule('mod3')">
+        <div class="module-num-col"><div class="module-num-big">03</div></div>
+        <div class="module-info-col">
+          <div class="module-name">Data Science &amp; Classic ML</div>
+          <div class="module-tags">
+            <span class="mtag mt-violet">PyTorch</span>
+            <span class="mtag mt-violet">XGBoost</span>
+            <span class="mtag mt-rose">LoRA Fine-tuning</span>
+          </div>
+        </div>
+        <div class="module-hours-col"><span class="mh-num">55</span><span class="mh-label">Hours</span></div>
+        <div class="module-toggle-col"><div class="toggle-icon">+</div></div>
+      </div>
+      <div class="module-body">
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="switchTab('mod3','theory')"><span class="tab-icon">📖</span>Theory Reference</button>
+          <button class="tab-btn" onclick="switchTab('mod3','labs')"><span class="tab-icon">🔬</span>Lab Sessions</button>
+        </div>
+        
+        <div class="tab-content active" id="mod3-theory">
+          <div class="theory-intro">
+            <div class="theory-intro-label">// Module Theory — From EDA to Deep Learning</div>
+            <p>Go beyond tutorials. Learn feature engineering, gradient boosting architectures, and modern Deep Learning utilizing PyTorch and HuggingFace's Parameter-Efficient Fine-Tuning (PEFT/LoRA).</p>
+          </div>
+          <div class="chapter" id="m3-ch1">
+            <div class="chapter-header" onclick="toggleChapter('m3-ch1')">
+              <div class="chapter-num">CH 01</div>
+              <div class="chapter-title">Predictive Modeling & XGBoost</div>
+              <div class="chapter-duration">15 HRS</div>
+              <div class="chapter-arrow">▶</div>
+            </div>
+            <div class="chapter-body">
+              <div class="theory-section">
+                <p>Tree-based models still dominate tabular data. We explore the mathematics behind Gradient Boosting and how to utilize Optuna for intelligent hyperparameter searches.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="mod3-labs">
+          <div class="lab-section-title">Lab 5 — End-to-End ML Pipeline (Fraud Detection)</div>
+          <div class="lab-meta"><span class="lab-badge">LAB 5</span><span class="lab-badge" style="background:var(--forest)">3 HRS</span></div>
+          <div class="lab-objective">
+            <div class="lab-objective-title">🎯 Learning Objectives</div>
+            <ul>
+              <li>Build a complete scikit-learn & XGBoost pipeline.</li>
+              <li>Tune hyperparameters dynamically with Optuna.</li>
+              <li>Track experiments with MLflow.</li>
+            </ul>
+          </div>
+          <div class="scenario-box">
+            <span class="scenario-tag">XGBoost</span> <span class="scenario-tag">Optuna</span> <span class="scenario-tag">MLflow</span>
+            <p><strong>Scenario:</strong> Students develop a fraud detection pipeline on imbalanced tabular data. They implement Optuna to conduct Bayesian hyperparameter optimization and utilize MLflow to record parameters, models, and metrics across trials.</p>
+            <p><strong>Deliverable:</strong> An optimized XGBoost model registered in MLflow with a deployed SHAP explanation plot detailing feature importance.</p>
+          </div>
+
+          <div class="lab-section-title">Lab 6 — Fine-tune BERT with LoRA</div>
+          <div class="lab-meta"><span class="lab-badge">LAB 6</span><span class="lab-badge" style="background:var(--forest)">3 HRS</span></div>
+          <div class="lab-objective">
+            <div class="lab-objective-title">🎯 Learning Objectives</div>
+            <ul>
+              <li>Apply LoRA (PEFT) to efficiently fine-tune Large Models.</li>
+              <li>Evaluate inference accuracy using HuggingFace `evaluate`.</li>
+            </ul>
+          </div>
+          <div class="scenario-box">
+            <span class="scenario-tag">Deep Learning</span> <span class="scenario-tag">HuggingFace</span> <span class="scenario-tag">PEFT</span>
+            <p><strong>Scenario:</strong> Fine-tuning entire LLMs is computationally expensive. In this lab, students freeze the core weights of a BERT model and inject Low-Rank Adapters (LoRA) to train a sentiment classifier, demonstrating how to train models using only ~0.27% of their parameters.</p>
+            <p><strong>Deliverable:</strong> A fine-tuned sequence classification model saved locally, capable of predicting sentiment on novel inputs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- MODULE 4: Agents -->
+    <div class="module-card" id="mod4">
+      <div class="module-header-bar" onclick="toggleModule('mod4')">
+        <div class="module-num-col"><div class="module-num-big">04</div></div>
+        <div class="module-info-col">
+          <div class="module-name">Advanced Python &amp; Agentic RAG <span class="gap-filler-pill">UPDATED</span></div>
+          <div class="module-tags">
+            <span class="mtag mt-rose">Graph Algorithms for Agents</span>
+            <span class="mtag mt-violet">ChromaDB</span>
+          </div>
+        </div>
+        <div class="module-hours-col"><span class="mh-num">68</span><span class="mh-label">Hours</span></div>
+        <div class="module-toggle-col"><div class="toggle-icon">+</div></div>
+      </div>
+      <div class="module-body">
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="switchTab('mod4','theory')"><span class="tab-icon">📖</span>Theory Reference</button>
+          <button class="tab-btn" onclick="switchTab('mod4','labs')"><span class="tab-icon">🔬</span>Lab Sessions</button>
+        </div>
+        
+        <div class="tab-content active" id="mod4-theory">
+          <div class="theory-intro">
+            <div class="theory-intro-label">// Module Theory — Agent Pathing & Retrieval</div>
+            <p>Graph Algorithms (DSA from Module 1) are explicitly applied to LangGraph State machine paths. Students learn how BFS/DFS algorithms mirror how autonomous agents traverse tools to achieve a reasoning goal.</p>
+          </div>
+          <div class="chapter" id="m4-ch1">
+            <div class="chapter-header" onclick="toggleChapter('m4-ch1')">
+              <div class="chapter-num">CH 01</div>
+              <div class="chapter-title">RAG Architecture & Vector Math</div>
+              <div class="chapter-duration">15 HRS</div>
+              <div class="chapter-arrow">▶</div>
+            </div>
+            <div class="chapter-body">
+              <div class="theory-section">
+                <p>Understanding Cosine Similarity, Dense Encoders vs Sparse Encoders (BM25), and how Maximal Marginal Relevance (MMR) solves retrieval homogenization.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="mod4-labs">
+          <div class="lab-section-title">Lab 7 — ReAct Agent from Scratch</div>
+          <div class="lab-meta"><span class="lab-badge">LAB 7</span><span class="lab-badge" style="background:var(--forest)">2.5 HRS</span></div>
+          <div class="lab-objective">
+            <div class="lab-objective-title">🎯 Learning Objectives</div>
+            <ul>
+              <li>Build the ReAct (Reason + Act) loop without framework abstraction.</li>
+              <li>Implement safely sandboxed Python execution tools.</li>
+            </ul>
+          </div>
+          <div class="scenario-box">
+            <span class="scenario-tag">LLMs</span> <span class="scenario-tag">Agentic Logic</span>
+            <p><strong>Scenario:</strong> Frameworks obscure how agents actually work. Students strip away LangChain and build a raw `while` loop that calls an LLM, parses a tool request (like a calculator or Python REPL), executes it locally, and feeds the output back until a final answer is achieved.</p>
+            <p><strong>Deliverable:</strong> A custom-built AI Agent class demonstrating core reasoning and tool-usage loops.</p>
+          </div>
+
+          <div class="lab-section-title">Lab 8 & 9 — LangGraph Multi-Agent & RAG Pipeline</div>
+          <div class="lab-meta"><span class="lab-badge">LAB 8/9</span><span class="lab-badge" style="background:var(--forest)">5.5 HRS</span></div>
+          <div class="lab-objective">
+            <div class="lab-objective-title">🎯 Learning Objectives</div>
+            <ul>
+              <li>Define cyclical state machines using LangGraph.</li>
+              <li>Integrate ChromaDB vector retrieval using MMR.</li>
+            </ul>
+          </div>
+          <div class="scenario-box">
+            <span class="scenario-tag">LangGraph</span> <span class="scenario-tag">ChromaDB</span> <span class="scenario-tag">RAG</span>
+            <p><strong>Scenario:</strong> Moving into enterprise orchestration, students construct a multi-agent system (Planner ➔ Researcher ➔ Writer ➔ Critic) mapping directly to a Directed Graph architecture. This is fused with a robust Retrieval-Augmented Generation pipeline backed by a local ChromaDB instance.</p>
+            <p><strong>Deliverable:</strong> A stateful, multi-actor application capable of researching an internal document corpus and iterating on generated drafts until they pass an automated critic node.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- MODULE 5: AWS & MLOps -->
+    <div class="module-card" id="mod5">
+      <div class="module-header-bar" onclick="toggleModule('mod5')">
+        <div class="module-num-col"><div class="module-num-big">05</div></div>
+        <div class="module-info-col">
+          <div class="module-name">AWS Platform &amp; MLOps Observability <span class="gap-filler-pill">NEW: GOVERNANCE</span></div>
+          <div class="module-tags">
+            <span class="mtag mt-forest">AI Safety / Guardrails</span>
+            <span class="mtag mt-indigo">Prometheus / Grafana</span>
+          </div>
+        </div>
+        <div class="module-hours-col"><span class="mh-num">72</span><span class="mh-label">Hours</span></div>
+        <div class="module-toggle-col"><div class="toggle-icon">+</div></div>
+      </div>
+      <div class="module-body">
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="switchTab('mod5','theory')"><span class="tab-icon">📖</span>Theory Reference</button>
+          <button class="tab-btn" onclick="switchTab('mod5','labs')"><span class="tab-icon">🔬</span>Lab Sessions</button>
+        </div>
+        
+        <div class="tab-content active" id="mod5-theory">
+          <div class="theory-intro">
+            <div class="theory-intro-label">// Module Theory — Production MLOps & Compliance</div>
+            <p>Deployment is only the beginning. Learn to monitor LLM performance, latency, and detect model drift in production via Prometheus/Grafana dashboards. Incorporates "AI Safety & Ethics" by implementing AWS Bedrock Guardrails to meet stringent 2026 enterprise compliance standards.</p>
+          </div>
+        </div>
+
+        <div class="tab-content" id="mod5-labs">
+          <div class="lab-section-title">Lab 10 — AWS Bedrock API & Integration</div>
+          <div class="lab-meta"><span class="lab-badge">LAB 10</span><span class="lab-badge" style="background:var(--forest)">3 HRS</span></div>
+          <div class="lab-objective">
+            <div class="lab-objective-title">🎯 Learning Objectives</div>
+            <ul>
+              <li>Call Claude via AWS Bedrock using Boto3.</li>
+              <li>Inject custom JSON tools schema for the AWS Converse API.</li>
+            </ul>
+          </div>
+          <div class="scenario-box">
+            <span class="scenario-tag">AWS Bedrock</span> <span class="scenario-tag">Cloud AI</span>
+            <p><strong>Scenario:</strong> Transitioning logic to managed cloud infrastructure. Students utilize the Boto3 SDK to interact with enterprise-grade foundation models hosted in a secure AWS VPC, formatting payloads specifically for the Bedrock Converse API.</p>
+            <p><strong>Deliverable:</strong> A cloud-connected application securely querying foundation models without exposing logic to public endpoints.</p>
+          </div>
+
+          <div class="lab-section-title">Lab 11 — MLOps Observability & AI Governance</div>
+          <div class="lab-meta"><span class="lab-badge">LAB 11</span><span class="lab-badge" style="background:var(--forest)">3.5 HRS</span></div>
+          <div class="lab-objective">
+            <div class="lab-objective-title">🎯 Learning Objectives</div>
+            <ul>
+              <li>Export LLM latency and token metrics using Prometheus endpoints.</li>
+              <li>Implement AWS Bedrock Guardrails to block PII and toxic prompt injections.</li>
+            </ul>
+          </div>
+          <div class="scenario-box">
+            <span class="scenario-tag">Governance</span> <span class="scenario-tag">Prometheus</span> <span class="scenario-tag">AI Safety</span>
+            <p><strong>Scenario:</strong> In 2026, unchecked models are a liability. Students attach Guardrail definitions to their AWS Bedrock invocations to automatically strip Personally Identifiable Information (PII) and block malicious prompts. Simultaneously, a FastAPI wrapper tracks response latency and token cost, exposing it to Grafana via Prometheus metrics.</p>
+            <p><strong>Deliverable:</strong> A production-monitored, secure inference endpoint compliant with enterprise AI safety protocols.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- MODULE 6: Capstone -->
+    <div class="module-card" id="mod6">
+      <div class="module-header-bar" onclick="toggleModule('mod6')">
+        <div class="module-num-col"><div class="module-num-big">06</div></div>
+        <div class="module-info-col">
+          <div class="module-name">Capstone Projects & Interview Prep</div>
+          <div class="module-tags">
+            <span class="mtag mt-amber">4 Production Apps</span>
+            <span class="mtag mt-indigo">Mock Tech Loop (DSA)</span>
+          </div>
+        </div>
+        <div class="module-hours-col"><span class="mh-num">40</span><span class="mh-label">Hours</span></div>
+        <div class="module-toggle-col"><div class="toggle-icon">+</div></div>
+      </div>
+      <div class="module-body">
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="switchTab('mod6','theory')"><span class="tab-icon">📖</span>Overview</button>
+          <button class="tab-btn" onclick="switchTab('mod6','labs')"><span class="tab-icon">🔬</span>Projects</button>
+        </div>
+        
+        <div class="tab-content active" id="mod6-theory">
+          <div class="theory-intro">
+            <div class="theory-intro-label">// Module Theory — Interview Readiness</div>
+            <p>Beyond building the 4 Capstone projects, week 12 includes a dedicated 2-hour Mock Technical Interview focusing purely on Data Structures & Algorithms applied to ML environments. This prepares candidates to bypass the initial technical screen at top-tier companies.</p>
+            <div class="info-box">
+              <div class="i-icon">ℹ️</div>
+              <p>Note: System Design is intentionally omitted from this prep block as our focus remains purely on algorithmic coding implementation for AI features.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="mod6-labs">
+          <!-- PROJECT A -->
+          <div class="project-card" id="projA">
+            <div class="project-header">
+              <div class="project-icon">💬</div>
+              <div class="project-title-col">
+                <div class="project-label">// CAPSTONE PROJECT A</div>
+                <div class="project-name">Enterprise RAG Chatbot API</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-stack">
+                <span class="stack-chip">FastAPI</span><span class="stack-chip">LangChain</span>
+                <span class="stack-chip">ChromaDB</span><span class="stack-chip">Anthropic API</span>
+                <span class="stack-chip">WebSocket</span>
+              </div>
+              <p class="lab-desc">Build a multi-session RAG chatbot with persistent memory. Manages conversation history per session and exposes an admin API for dynamic document vectorization via ChromaDB.</p>
+            </div>
+          </div>
+
+          <!-- PROJECT B -->
+          <div class="project-card" id="projB">
+            <div class="project-header">
+              <div class="project-icon">📊</div>
+              <div class="project-title-col">
+                <div class="project-label">// CAPSTONE PROJECT B</div>
+                <div class="project-name">Autonomous Data Analyst Agent</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-stack">
+                <span class="stack-chip">SQL</span><span class="stack-chip">Pandas</span>
+                <span class="stack-chip">Matplotlib</span><span class="stack-chip">Python REPL Tool</span>
+              </div>
+              <p class="lab-desc">Agent dynamically queries a PostgreSQL/SQLite database using NL-to-SQL logic, extracts data into Pandas, executes statistical analysis, and generates visualization charts autonomously.</p>
+            </div>
+          </div>
+
+          <!-- PROJECT C -->
+          <div class="project-card" id="projC">
+            <div class="project-header">
+              <div class="project-icon">🔍</div>
+              <div class="project-title-col">
+                <div class="project-label">// CAPSTONE PROJECT C</div>
+                <div class="project-name">Agentic Code Review System</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-stack">
+                <span class="stack-chip">FastAPI Webhooks</span><span class="stack-chip">Ruff</span>
+                <span class="stack-chip">Bandit Security</span>
+              </div>
+              <p class="lab-desc">A webhook server receives GitHub PR events, executes Bandit and Ruff analysis, and utilizes Claude to post a synthesized, secure code-review JSON payload directly to the repository PR thread.</p>
+            </div>
+          </div>
+
+          <!-- PROJECT D -->
+          <div class="project-card" id="projD">
+            <div class="project-header">
+              <div class="project-icon">📄</div>
+              <div class="project-title-col">
+                <div class="project-label">// CAPSTONE PROJECT D</div>
+                <div class="project-name">AI Document Processing Pipeline</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-stack">
+                <span class="stack-chip">PyMuPDF</span><span class="stack-chip">Pydantic</span>
+                <span class="stack-chip">Asyncio</span>
+              </div>
+              <p class="lab-desc">Extracts text from PDFs concurrently via asyncio, utilizes Pydantic for strict structured JSON entity extraction (Invoices/Contracts), and stores summarized metadata securely into SQL.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="schedule" class="schedule-section">
+  <div class="container">
+    <div class="schedule-header">
+      <div><div class="section-label">12-Week Roadmap</div><h2 class="section-title">Training <em>Schedule</em></h2></div>
+      <p>Expanded to 320 total hours — merging core Python, ML-Flavored DSA, SQL, Data Engineering, and production AWS AI deployment.</p>
+    </div>
+    <table class="schedule-table">
+      <thead><tr><th>Week</th><th>Phase</th><th>Topics</th><th>Deliverable / Focus</th></tr></thead>
+      <tbody>
+        <tr><td><span class="week-num">WK 01</span></td><td><span class="phase-pill mt-indigo">Python+DSA</span></td><td><span class="week-title">Fundamentals, Arrays, HashMaps, Big-O Analysis</span></td><td>Lab 1: Pipeline / Lab 2B: DSA Pathfinding</td></tr>
+        <tr><td><span class="week-num">WK 02</span></td><td><span class="phase-pill mt-indigo">Python+DSA</span></td><td><span class="week-title">OOP, Trees, Graphs (BFS/DFS), Heaps, Sorting, DP</span></td><td>Algorithmic Efficiency & Live Coding</td></tr>
+        <tr><td><span class="week-num">WK 03</span></td><td><span class="phase-pill mt-orange">SQL/Dev</span></td><td><span class="week-title">SQL Queries, Relational Databases, PostgreSQL</span></td><td>Lab 3: Dockerized FastAPI with DBs</td></tr>
+        <tr><td><span class="week-num">WK 04</span></td><td><span class="phase-pill mt-orange">DevTools</span></td><td><span class="week-title">CI/CD, Docker Compose, MLflow tracking</span></td><td>Lab 4: Full Automated Pipeline</td></tr>
+        <tr><td><span class="week-num">WK 05</span></td><td><span class="phase-pill mt-violet">Data/ML</span></td><td><span class="week-title">Pandas, Scikit-learn, XGBoost, Optuna</span></td><td>Lab 5: Fraud Detection Pipeline</td></tr>
+        <tr><td><span class="week-num">WK 06</span></td><td><span class="phase-pill mt-violet">Deep Lrn</span></td><td><span class="week-title">PyTorch, Transformers, HuggingFace, LoRA</span></td><td>Lab 6: Fine-tune BERT with PEFT</td></tr>
+        <tr><td><span class="week-num">WK 07</span></td><td><span class="phase-pill mt-rose">Agents</span></td><td><span class="week-title">LLM APIs, Graph Algorithms for Agents, RAG</span></td><td>Lab 7: ReAct Agent + Lab 9: RAG</td></tr>
+        <tr><td><span class="week-num">WK 08</span></td><td><span class="phase-pill mt-rose">Agents</span></td><td><span class="week-title">StateGraph, CrewAI, persistent memory</span></td><td>Lab 8: Multi-Agent Researcher</td></tr>
+        <tr><td><span class="week-num">WK 09</span></td><td><span class="phase-pill mt-forest">AWS Cloud</span></td><td><span class="week-title">AWS IAM, Lambda, Bedrock Converse API</span></td><td>Lab 10: Bedrock Agent</td></tr>
+        <tr><td><span class="week-num">WK 10</span></td><td><span class="phase-pill mt-forest">AWS Cloud</span></td><td><span class="week-title">SageMaker Pipelines, CDK IaC deployments</span></td><td>Cloud Architecture build</td></tr>
+        <tr><td><span class="week-num">WK 11</span></td><td><span class="phase-pill mt-forest">MLOps/Gov</span></td><td><span class="week-title">Prometheus, Grafana, Model Drift, AI Guardrails</span></td><td>Lab 11: Production Observability</td></tr>
+        <tr><td><span class="week-num">WK 12</span></td><td><span class="phase-pill mt-amber">Capstone</span></td><td><span class="week-title">Architecture build, Demo Day, Mock Tech Loop</span></td><td>Projects Demo + DSA Mock Interview</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="tools" class="tools-section">
+  <div class="container">
+    <div class="tools-header">
+      <div><div class="section-label">Tech Stack</div><h2 class="section-title">Tools &amp; <em>Technologies</em></h2></div>
+      <p>Every tool is production-grade and actively used in 2026 enterprise architectures.</p>
+    </div>
+    <div class="tools-grid">
+      <div class="tool-card"><div class="tool-icon">🐍</div><div class="tool-name">Python &amp; DSA</div><div class="tool-desc">async, OOP, type hints, Graph Traversal, Heaps</div></div>
+      <div class="tool-card"><div class="tool-icon">🗄️</div><div class="tool-name">PostgreSQL</div><div class="tool-desc">Relational modeling, complex SQL queries</div></div>
+      <div class="tool-card"><div class="tool-icon">🔥</div><div class="tool-name">PyTorch 2.x</div><div class="tool-desc">deep learning, autograd, TorchDynamo</div></div>
+      <div class="tool-card"><div class="tool-icon">🦜</div><div class="tool-name">LangGraph</div><div class="tool-desc">Agent orchestration, RAG, stateful workflows</div></div>
+      <div class="tool-card"><div class="tool-icon">☁️</div><div class="tool-name">Amazon Bedrock</div><div class="tool-desc">Managed APIs, Guardrails, AI Safety</div></div>
+      <div class="tool-card"><div class="tool-icon">👁️</div><div class="tool-name">Grafana &amp; Prometheus</div><div class="tool-desc">MLOps observability, latency & drift monitoring</div></div>
+      <div class="tool-card"><div class="tool-icon">🐳</div><div class="tool-name">Docker / ECR</div><div class="tool-desc">containerisation, CI/CD, Compose environments</div></div>
+      <div class="tool-card"><div class="tool-icon">🔍</div><div class="tool-name">ChromaDB</div><div class="tool-desc">vector databases, embedding storage, MMR</div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Data &amp; <span>AI</span> Mastery</div>
+  <p>320-Hour Professional Certification Track<br>Python · DSA · Data Eng · Deep Learning · Agents · AWS · MLOps</p>
+</footer>
+<script>
+function toggleModule(id){document.getElementById(id).classList.toggle('open')}
+function switchTab(modId,tab){
+  const card=document.getElementById(modId);
+  card.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  card.querySelectorAll('.tab-content').forEach(c=>c.classList.remove('active'));
+  card.querySelectorAll('.tab-btn').forEach(b=>{if(b.onclick&&b.onclick.toString().includes("'"+tab+"'"))b.classList.add('active')});
+  const el=document.getElementById(modId+'-'+tab);
+  if(el)el.classList.add('active');
+}
+function toggleChapter(id){document.getElementById(id).classList.toggle('ch-open')}
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.querySelectorAll('.progress-fill').forEach(bar=>{
+        const w=bar.style.width;bar.style.width='0';
+        setTimeout(()=>bar.style.width=w,150);
+      });
+      obs.unobserve(e.target);
+    }
+  });
+},{threshold:0.3});
+const pb=document.getElementById('progress-bars');
+if(pb)obs.observe(pb);
+document.getElementById('mod1').classList.add('open');
+</script>
+</body>
+</html>

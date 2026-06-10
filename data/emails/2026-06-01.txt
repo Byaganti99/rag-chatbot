@@ -1,0 +1,14 @@
+Date: 2026-06-01
+Subject: Daily Training Update — Session Completed
+Session Topic: LangChain Fundamentals
+Status: Completed
+
+Hi team,
+
+Today's session on LangChain Fundamentals is complete. We covered the core
+abstractions: chat models, prompt templates, output parsers, and how to compose
+them into chains using the LCEL runnable interface. Attendees built a small
+summarization chain and learned how streaming and batching work.
+
+Regards,
+Training Team

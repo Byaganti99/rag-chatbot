@@ -1,0 +1,13 @@
+Date: 2026-06-08
+Subject: Daily Training Update — Session Completed
+Session Topic: AWS SageMaker
+Status: Completed
+
+Hi team,
+
+The AWS SageMaker session is complete. We covered SageMaker notebooks, launching
+managed training jobs, hyperparameter tuning, and deploying a trained model to a
+real-time managed endpoint. Attendees deployed a sample model and invoked it.
+
+Regards,
+Training Team

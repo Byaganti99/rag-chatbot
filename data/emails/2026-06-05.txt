@@ -1,0 +1,14 @@
+Date: 2026-06-05
+Subject: Daily Training Update — Session Completed
+Session Topic: Prompt Engineering
+Status: Completed
+
+Hi team,
+
+Today's Prompt Engineering session is done. We covered few-shot prompting,
+structured/JSON output, the role of system instructions, and techniques to make
+prompts more reliable. We also looked at how to evaluate prompt quality with a
+small test set before shipping.
+
+Regards,
+Training Team

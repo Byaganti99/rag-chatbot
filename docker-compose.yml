@@ -1,0 +1,36 @@
+services:
+  db:
+    # Postgres + the pgvector extension preinstalled (stores tables AND vectors).
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: training
+      POSTGRES_PASSWORD: training
+      POSTGRES_DB: training
+    ports:
+      # Host 5440 -> container 5432 (5432/5433 were already in use on this host).
+      - "5440:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U training"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      # Inside the compose network, reach Postgres by the service name "db".
+      # This overrides DATABASE_URL from .env (which points at localhost).
+      DATABASE_URL: postgresql+psycopg://training:training@db:5432/training
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  pgdata:

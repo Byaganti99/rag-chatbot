@@ -1,0 +1,14 @@
+Date: 2026-06-04
+Subject: Daily Training Update — Session Completed
+Session Topic: Vector Databases
+Status: Completed
+
+Hi team,
+
+The Vector Databases session is complete. We discussed how embeddings are
+indexed for fast similarity search, the difference between exact and approximate
+nearest-neighbor search, and compared Chroma, Pinecone and OpenSearch. Attendees
+loaded a dataset into Chroma and ran similarity queries.
+
+Regards,
+Training Team

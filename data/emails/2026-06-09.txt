@@ -1,0 +1,14 @@
+Date: 2026-06-09
+Subject: Daily Training Update — Session Completed
+Session Topic: Amazon Bedrock
+Status: Completed
+
+Hi team,
+
+Today we completed Amazon Bedrock. We covered invoking foundation models through
+the Bedrock API, generating embeddings with Amazon Titan, and wiring up a Bedrock
+knowledge base for retrieval. We compared Bedrock-hosted models with self-hosted
+options for enterprise use.
+
+Regards,
+Training Team

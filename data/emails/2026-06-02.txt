@@ -1,0 +1,14 @@
+Date: 2026-06-02
+Subject: Daily Training Update — Session Completed
+Session Topic: LangGraph
+Status: Completed
+
+Hi team,
+
+The LangGraph session wrapped up today. We learned how to model agent workflows
+as graphs of nodes and edges, how shared state flows between nodes, and how
+conditional edges enable routing and branching. We built a stateful graph with
+an intent-classification node that routes to different downstream tools.
+
+Regards,
+Training Team

@@ -1,0 +1,14 @@
+Date: 2026-06-03
+Subject: Daily Training Update — Session Completed
+Session Topic: RAG Systems
+Status: Completed
+
+Hi team,
+
+Today we completed RAG Systems. We walked through the full Retrieval Augmented
+Generation pipeline: document chunking strategies, generating embeddings,
+storing them in a vector database, retrieving relevant context for a query, and
+grounding the LLM's answer in that context to reduce hallucinations.
+
+Regards,
+Training Team
